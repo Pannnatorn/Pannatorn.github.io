@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>MusicWave - แนะนำเพลงของคุณ</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #fff;
+        }
+
+        header {
+            background-color: #1DB954;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 16px;
+        }
+
+        nav a:hover {
+            background-color: #1DB954;
+            border-radius: 20px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .song-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .song-card {
+            background-color: #282828;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .song-card:hover {
+            transform: scale(1.05);
+        }
+
+        .song-card img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        .song-title {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .artist {
+            color: #b3b3b3;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a1a1a;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎵 MusicWave</h1>
+        <p>ค้นหาและแนะนำเพลงที่คุณชื่นชอบ</p>
+    </header>
+
+    <nav>
+        <a href="#">หน้าแรก</a>
+        <a href="#">เพลงแนะนำ</a>
+        <a href="#">เพลย์ลิสต์</a>
+        <a href="#">โปรไฟล์</a>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">🎧 เพลงแนะนำสำหรับคุณ</h2>
+        <div class="song-list">
+            <div class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d0000b273e1e6ed2cc5ddedbc8a46182f" alt="Song 1">
+                <div class="song-title">Lover</div>
+                <div class="artist">Taylor Swift</div>
+            </div>
+            <div class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d0000b273e8b3ec9b1a7d6f3789892294" alt="Song 2">
+                <div class="song-title">Blinding Lights</div>
+                <div class="artist">The Weeknd</div>
+            </div>
+            <div class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d0000b273b0eebd8a71265f652c26642d" alt="Song 3">
+                <div class="song-title">Peaches</div>
+                <div class="artist">Justin Bieber</div>
+            </div>
+            <div class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d0000b27345689f6ff5206b8e07a0e8f7" alt="Song 4">
+                <div class="song-title">Levitating</div>
+                <div class="artist">Dua Lipa</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 MusicWave | เว็บไซต์แนะนำเพลงเพื่อคุณ 🎶
+    </footer>
+</body>
+</html>
